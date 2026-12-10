@@ -1,0 +1,3 @@
+[submodule "baton"]
+	path = baton
+	url = https://github.com/purushothdl/baton-rtos.git
