@@ -4,8 +4,8 @@
 #include "stm32f4xx.h"
 
 /*
- * The one DMA step every program repeats. Stream setup and flags stay in the
- * programs: they differ per use, and the register writes are worth seeing.
+ * The one DMA step every user repeats. Stream setup and flags stay with each
+ * user: they differ per use, and the register writes are worth seeing.
  */
 
 /* The configuration bits are write-protected while EN = 1 (RM0390 p.227), and

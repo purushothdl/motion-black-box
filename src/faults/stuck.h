@@ -4,7 +4,7 @@
 #include <stdint.h>
 
 /*
- * A test for step 4c: a task that stops cooperating. When asked, the task
+ * A fault test: a task that stops cooperating. When asked, the task
  * spins in a loop for a while, never sleeping, as a bug might make it.
  *
  *   Talk   --> stuck_ask(): "Detect, get stuck for 5000 ms"

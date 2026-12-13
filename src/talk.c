@@ -13,7 +13,7 @@
 #include "uart.h"
 
 #define TALK_POLL_MS    10u                     /* how often it looks for typed characters */
-#define STUCK_MAX_S      60u                     /* longest test: keeps a typo from being forever */
+#define STUCK_MAX_S     60u                     /* longest test: keeps a typo from being forever */
 #define AROUND          2u                      /* readings shown on each side of a knock */
 
 static baton_task_t *g_record;
@@ -25,7 +25,7 @@ void talk_init(baton_task_t *record, baton_task_t *detect)
     g_detect = detect;
 }
 
-/* ---------- commands ---------- */
+/* ---------- the watchdog ---------- */
 
 /* Restarts the watchdog only if Record and Detect made progress since the
  * last call:
@@ -53,6 +53,8 @@ static void tend(void)
         watchdog_kick();
     }
 }
+
+/* ---------- commands ---------- */
 
 static void cmd_status(char *args[])
 {

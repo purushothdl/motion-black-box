@@ -9,7 +9,7 @@
 
 /*
  * A motion black box on Baton: it records the MPU-6500 all the time and keeps
- * the second before and after a knock. The sensor is wired as in programs/imu.
+ * the second before and after a knock. Wiring: see the README.
  *
  *   sampler.c      hardware: reads the sensor every 1 ms into Record's tray
  *   watchdog.c     resets the chip unless Talk sees every task making progress

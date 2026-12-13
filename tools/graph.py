@@ -1,11 +1,11 @@
 #!/usr/bin/env python3
 """Fetch a knock from the black box and draw it.
 
-    python3 tools/graph.py               ask the board for its recording
+    python3 tools/graph.py               ask the board for its recording (or: make graph)
     python3 tools/graph.py knock.csv     draw one saved earlier
 
 Quit `make monitor` first: only one program can use the serial port. Saves
-knock-<reading>.csv and .html in build/black_box/ and opens the graph. Needs only
+knock-<reading>.csv and .html in build/graphs/ and opens the graph. Needs only
 Python's standard library. Saving into build/ means `make clean` deletes them.
 """
 import csv
@@ -21,8 +21,8 @@ import termios
 import time
 from pathlib import Path
 
-REPO = Path(__file__).resolve().parents[2]
-OUT = REPO / "build" / "black_box"
+REPO = Path(__file__).resolve().parents[1]
+OUT = REPO / "build" / "graphs"
 SILENCE_S = 3                       # no bytes for this long: give up
 
 ROW = re.compile(r"(\d+)((?:,-?\d+){3}(?:,-?\d+\.\d){3})$")

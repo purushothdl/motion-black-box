@@ -4,7 +4,7 @@
 #include <stdint.h>
 #include "sampler.h"
 
-#define KNOCK_MG        3500u               /* a first guess, between movement and a tap */
+#define KNOCK_MG        3500u               /* light taps jump about 600, hard knocks 5700 and up */
 
 /*
  * Looks for knocks.
